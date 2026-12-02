@@ -1,13 +1,13 @@
 {
- "momento": "2026-11-30T20:16:53Z",
+ "momento": "2026-12-02T04:27:22Z",
  "comando": "opendata",
  "ano": 2027,
  "erros": [],
  "ficheiro_ar": "OEPropostasAlteracao2027Or_json.txt",
- "url": "https://app.parlamento.pt/webutils/docs/doc.txt?path=T4sE7U%2fasHUzr3BXqeSUyRj4CHfMnFmzPzAJYry8Sg5A0ZD54qDDOpAfhUh6ZMib15NvoKCrv1xXavmKKtgwtYAMAIyp%2bbHpHdjNzFq3U4NVyMM2U4v83xw3HeI0cjhAr%2fT05Kvw25OvCFHrQfvlppEkBWHV0QsK6wsHpjUU%2bVazCkTAXfXAGvZ0KU2FKr2nFQg3Pujc8nvWvm5UDABLCudD0G4ywRXX71pfphX%2fdpcervtaQwdP7dW%2bmmh9D1QFzzeTzd9w7DwS%2fqdQkscBbwekFSfamw9FTEOJM3TMOUz2kUE2AAhi8fLC50BWhP1N8tzrXE5%2bRgcNtY%2bdZSluw0E6WqhaMOdRQ7Le7cbXtydtuYvEP4%2be11kC0Kt6X45uF4pVkqxK6I0CB91Evlgv1DjgroubcKxQXZj9w%2bOi2PI%3d&fich=OEPropostasAlteracao2027Or_json.txt&Inline=true",
+ "url": "https://app.parlamento.pt/webutils/docs/doc.txt?path=m8pyDn%2bZ9o9MxsKY7h0AZRsRvO8%2b3jPEsdL5HSAJ1dJmC7ZS9G%2bUaYJ5LpJ5hUNcGi5or0YEEw43uSQrsc98nyydHIlZT7k0DpJnKyLt7VaWcBIME65UzPrQpnutbc9nVE638x6EXQv5sYGxs6bOfwZLh3CoNwwpC%2f8rz%2bwzKZ8MNCnluvCC29Der0poZt9fTtL6h0qguF4j%2bRiw2hqLtgvh1MEDQWxxvIZKl2bzVh6ddoUpLDfC%2fmCWizL0InX1hznRo1CEiLRMIHsVAO%2brpIqbS8J%2fNUkWXUSwadzRzrDKOuE1GJF23cAIAfjZoxzFf8yGce29h04Q4ETBRhGPzARKSVYMUpJCPhmTJ59wrx8CgAvUsJ6b0NxilwkH63MO3LkWx%2bVFmCueA2aaDlkX6gg741X%2fH0W4uD0k61wCoj8%3d&fich=OEPropostasAlteracao2027Or_json.txt&Inline=true",
  "ultima_modificacao_ar": "",
  "capturados": 2919,
- "eventos": 0,
+ "eventos": 4,
  "resumo": {
   "registos": 3026,
   "pa": 2777,
@@ -24,9 +24,9 @@
    "IL": 72
   },
   "por_estado": {
-   "rejeitada": 2468,
-   "aprovada": 332,
-   "em apreciação": 109,
+   "rejeitada": 2467,
+   "aprovada": 334,
+   "em apreciação": 108,
    "retirada": 54,
    "aprovada parcialmente": 36,
    "não admitida": 19,
