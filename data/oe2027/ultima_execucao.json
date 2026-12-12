@@ -1,10 +1,10 @@
 {
- "momento": "2026-12-11T00:09:42Z",
+ "momento": "2026-12-12T00:29:23Z",
  "comando": "opendata",
  "ano": 2027,
  "erros": [],
  "ficheiro_ar": "OEPropostasAlteracao2027Or_json.txt",
- "url": "https://app.parlamento.pt/webutils/docs/doc.txt?path=547ee7d6-f869-4233-b319-95b7091acd29&fich=OEPropostasAlteracao2027Or_json.txt&Inline=true",
+ "url": "https://app.parlamento.pt/webutils/docs/doc.txt?path=4ba9f266-9907-4feb-a6ce-e3cb91d4552e&fich=OEPropostasAlteracao2027Or_json.txt&Inline=true",
  "ultima_modificacao_ar": "",
  "capturados": 2919,
  "eventos": 0,
@@ -13,6 +13,7 @@
   "pa": 2777,
   "por_proponente": {
    "CH": 726,
+   "Ninsc": 694,
    "PCP": 669,
    "L": 524,
    "BE": 376,
